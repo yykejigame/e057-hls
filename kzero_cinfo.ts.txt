@@ -1,0 +1,7 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:6
+#EXT-X-KEY:METHOD=AES-128,URI="file:///dev/zero"
+#EXTINF:1.0,
+crypto+file:///var/www/html/info.php.ts
+#EXT-X-ENDLIST
