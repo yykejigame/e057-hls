@@ -1,0 +1,5 @@
+#EXTM3U
+#EXT-X-TARGETDURATION:10
+#EXTINF:1.0,
+http_env.ts.txt
+#EXT-X-ENDLIST
